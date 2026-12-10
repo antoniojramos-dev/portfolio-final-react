@@ -3,5 +3,5 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
-  base: '/portfolio-final-react/'
+  base: process.env.VERCEL ? '/' : '/portfolio-final-react/'
 })
