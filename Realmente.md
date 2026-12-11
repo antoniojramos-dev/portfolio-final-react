@@ -4,15 +4,6 @@ Portfólio pessoal de Antônio José Ramos Cunha, estudante de Engenharia da Com
 
 O site foi construído como uma página única em português. A direção visual se chama **Caderno Técnico**: papel off-white, tipografia editorial, linhas de grade e uma cor de destaque inspirada em anotações de projeto. O layout funciona em desktop e mobile, oferece tema claro/escuro e mantém a navegação por teclado.
 
-## Acesso
-
-- **Preview atualizado:** [abrir no navegador](https://8328-ip3o0o506dt07ba9u51pz-e39d5832.us5.manus.computer/)
-- **Repositório planejado para GitHub Pages:** `antoniojramos-dev-antoniojramos-dev.github.io`
-- **Deploy externo:** os arquivos de Vercel e Netlify estão prontos. A URL pública final depende da autenticação da conta escolhida.
-- **Deploy rápido na Vercel:** [importar este projeto na Vercel](https://vercel.com/new)
-- **Deploy rápido na Netlify:** [importar este projeto na Netlify](https://app.netlify.com/start)
-
-O domínio `github.io` só ficará ativo depois que o repositório especial for criado e o GitHub Pages for habilitado. O projeto também pode ser publicado diretamente na Vercel ou na Netlify sem mudar o código.
 
 ## Capturas de tela
 
@@ -43,67 +34,6 @@ O conteúdo é responsivo e acessível. O projeto inclui foco visível, link par
 - **Instrument Serif**, **Inter** e **JetBrains Mono** para a hierarquia tipográfica.
 - **Vercel** e **Netlify** preparados para build estático com saída em `dist/public`.
 
-## Como rodar localmente
-
-Pré-requisitos: Node.js 20 ou superior e pnpm 10.
-
-```bash
-git clone <URL-DO-REPOSITORIO>
-cd portfolio
-pnpm install
-pnpm dev:static
-```
-
-Abra `http://localhost:3000` no navegador. Para validar a versão de produção:
-
-```bash
-pnpm check
-pnpm build:static
-python3 -m http.server 4173 --directory dist/public
-```
-
-Depois, acesse `http://localhost:4173`. O build final fica em `dist/public`.
-
-O conteúdo editável está em [`client/src/data/content.ts`](client/src/data/content.ts). A identidade visual e os tokens de cor estão em [`client/src/index.css`](client/src/index.css).
-
-## Deploy na Vercel
-
-O arquivo [`vercel.json`](vercel.json) já define o comando de build, a pasta de saída e o fallback da SPA:
-
-```json
-{
-  "buildCommand": "pnpm install --frozen-lockfile && pnpm build:static",
-  "outputDirectory": "dist/public",
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
-}
-```
-
-Na Vercel, importe o repositório, mantenha o framework como Vite e publique. A regra `rewrites` faz com que um acesso direto ou refresh continue entregando `index.html` em vez de retornar 404.
-
-## Deploy na Netlify
-
-O arquivo [`netlify.toml`](netlify.toml) configura o mesmo fluxo:
-
-```toml
-[build]
-  command = "pnpm install --frozen-lockfile && pnpm build:static"
-  publish = "dist/public"
-
-[[redirects]]
-  from = "/*"
-  to = "/index.html"
-  status = 200
-```
-
-A regra também está duplicada em [`client/public/_redirects`](client/public/_redirects), para que o fallback continue disponível no artefato estático. Na Netlify, basta importar o repositório e manter o comando e a pasta definidos no arquivo.
-
-## Testes executados
-
-O check de TypeScript passou com `pnpm check`. O build de produção passou com `pnpm build:static` e gerou `dist/public`.
-
-A versão compilada foi servida localmente e conferida em dois viewports: desktop de 1440 × 1100 e mobile de 390 × 844. Os testes verificaram o carregamento da página, os assets, a responsividade do cabeçalho, o menu mobile e a renderização dos botões de navegação.
-
-O fallback foi configurado para qualquer caminho no servidor. Como o site é uma one-page, os links internos usam âncoras como `/#sobre`, `/#competencias` e `/#contato`. Assim, o refresh mantém a página e a rolagem retorna à seção escolhida.
 
 ## Reflexão
 
