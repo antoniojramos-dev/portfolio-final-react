@@ -9,11 +9,11 @@ O site foi construído como uma página única em português. A direção visual
 
 ### Desktop
 
-![Portfólio em desktop — 1440 × 1100](https://private-us-east-1.manuscdn.com/sessionFile/BbWvdAvbeXH8D7y1rbQOvD/sandbox/1nKbeWbVguZhxlGR74JzJ7-images_1796997476819_na1fn_L2hvbWUvdWJ1bnR1L3BvcnRmb2xpby9kb2NzL3NjcmVlbnNob3RzL3BvcnRmb2xpby1kZXNrdG9w.png?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvQmJXdmRBdmJlWEg4RDd5MXJiUU92RC9zYW5kYm94LzFuS2JlV2JWZ3VaaHhsR1I3NEp6SjctaW1hZ2VzXzE3OTY5OTc0NzY4MTlfbmExZm5fTDJodmJXVXZkV0oxYm5SMUwzQnZjblJtYjJ4cGJ5OWtiMk56TDNOamNtVmxibk5vYjNSekwzQnZjblJtYjJ4cGJ5MWtaWE5yZEc5dy5wbmciLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg3NjE2MDB9fX1dfQ__&Key-Pair-Id=K2QY5QTL8JSY6C&Signature=MEUCIQDhaksB03zlJ54B95BeNRqBlANXBDnkIwQZvdhbRru1ZwIgYnaG0Bxpy8iy~6YieUpPwW7lrAK7EGTSS~a21cdw-Zo_)
+![Portfólio em desktop — 1440 × 1100](![Portfólio publicado na Vercel em desktop — 1440 × 1100](docs/screenshots/portfolio-desktop.png)
 
 ### Mobile
 
-![Portfólio em mobile — 390 × 844](https://private-us-east-1.manuscdn.com/sessionFile/BbWvdAvbeXH8D7y1rbQOvD/sandbox/1nKbeWbVguZhxlGR74JzJ7-images_1796997476819_na1fn_L2hvbWUvdWJ1bnR1L3BvcnRmb2xpby9kb2NzL3NjcmVlbnNob3RzL3BvcnRmb2xpby1tb2JpbGU.png?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvQmJXdmRBdmJlWEg4RDd5MXJiUU92RC9zYW5kYm94LzFuS2JlV2JWZ3VaaHhsR1I3NEp6SjctaW1hZ2VzXzE3OTY5OTc0NzY4MTlfbmExZm5fTDJodmJXVXZkV0oxYm5SMUwzQnZjblJtYjJ4cGJ5OWtiMk56TDNOamNtVmxibk5vYjNSekwzQnZjblJtYjJ4cGJ5MXRiMkpwYkdVLnBuZyIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODc2MTYwMH19fV19&Key-Pair-Id=K2QY5QTL8JSY6C&Signature=MEUCIQC2adXuquFNdWovJG4Kq29gB~ZksS4qNXiAv6SVPzgr9wIgS9FxQ~zflWK~N4ZtyY05ERm79dcRXz9KokyGWr0Ya7o_)
+![Portfólio em mobile — 390 × 844]![Portfólio publicado na Vercel em mobile — 390 × 844](docs/screenshots/portfolio-mobile.png)
 
 ## O que foi implementado
 
