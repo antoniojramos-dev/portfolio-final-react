@@ -59,6 +59,4 @@ netlify.toml          build e SPA fallback para Netlify
 vercel.json           build e SPA fallback para Vercel
 ```
 
-## Licença
 
-Este projeto é pessoal e pode ser usado como referência de estudo. Adapte o conteúdo, os links e os dados de contato antes de publicar uma cópia própria.
