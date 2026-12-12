@@ -9,11 +9,11 @@ O site foi construído como uma página única em português. A direção visual
 
 ### Desktop
 
-![Portfólio em desktop — 1440 × 1100](![Portfólio publicado na Vercel em desktop — 1440 × 1100](docs/screenshots/portfolio-desktop.png)
+![Portfólio publicado na Vercel em desktop — 1440 × 1100](docs/screenshots/portfolio-desktop.png)
 
 ### Mobile
 
-![Portfólio em mobile — 390 × 844]![Portfólio publicado na Vercel em mobile — 390 × 844](docs/screenshots/portfolio-mobile.png)
+![Portfólio publicado na Vercel em mobile — 390 × 844](docs/screenshots/portfolio-mobile.png)
 
 ## O que foi implementado
 
