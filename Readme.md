@@ -5,15 +5,13 @@ Portfólio pessoal de Antônio José Ramos Cunha, estudante de Engenharia da Com
 O site foi construído como uma página única em português. A direção visual se chama **Caderno Técnico**: papel off-white, tipografia editorial, linhas de grade e uma cor de destaque inspirada em anotações de projeto. O layout funciona em desktop e mobile, oferece tema claro/escuro e mantém a navegação por teclado.
 
 
-## Capturas de tela
-
 ### Desktop
 
-![Portfólio publicado na Vercel em desktop — 1440 × 1100](docs/screenshots/portfolio-desktop.png)
+![Portfólio publicado na Vercel em desktop — 1440 × 1100](portfolio-readme-update-structured/docs/screenshots/portfolio-desktop.png)
 
 ### Mobile
 
-![Portfólio publicado na Vercel em mobile — 390 × 844](docs/screenshots/portfolio-mobile.png)
+![Portfólio publicado na Vercel em mobile — 390 × 844](portfolio-readme-update-structured/docs/screenshots/portfolio-mobile.png)
 
 ## O que foi implementado
 
